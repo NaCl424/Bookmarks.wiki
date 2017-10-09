@@ -1,0 +1,41 @@
+# Chips
+###### iOS开发 数据持久化之对象归档
+http://www.jianshu.com/p/515673be8880
+###### App上架教程
+http://www.cocoachina.com/appstore/20160708/16990.html
+###### TextKit
+http://www.jianshu.com/p/3f445d7f44d6
+###### IDEA
+http://www.waitsun.com/jetbrains-intellij-idea-15-0.html
+###### 九宫格密码
+http://www.jianshu.com/p/5236e739247a
+###### 玉令天下博客
+http://yulingtianxia.com/
+###### LLVM
+http://llvm.org/
+###### 掘金翻译
+https://github.com/xitu/gold-miner
+###### 从零搭建和配置OSX开发环境
+http://yuez.me/cong-ling-da-jian-he-pei-zhi-osxkai-fa-huan-jing/
+###### iOS打包IPA
+http://www.jianshu.com/p/9df7d8930a3e
+###### iOS证书
+http://www.lidaze.com/2015/06/07/iOS%E6%B7%BB%E5%8A%A0%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E4%B8%8E%E8%B0%83%E8%AF%95/
+###### 七牛云直播技术博客
+http://blog.qiniu.com/archives/6606
+###### 苹果开源代码
+http://www.oschina.net/news/35019/apple-open-source
+
+***
+
+# 第三方库
+###### 图片轮播
+https://github.com/codingZero/XRCarouselView
+###### 表单
+https://github.com/neoneye/SwiftyFORM
+
+https://github.com/xmartlabs/XLForm
+
+https://github.com/xmartlabs/Eureka
+
+***
