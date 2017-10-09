@@ -30,7 +30,7 @@ http://www.oschina.net/news/35019/apple-open-source
 
 ## 第三方库
 ###### 图片轮播
-https://github.com/codingZero/XRCarouselView
+* https://github.com/codingZero/XRCarouselView
 ###### 表单
 * https://github.com/neoneye/SwiftyFORM
 * https://github.com/xmartlabs/XLForm
@@ -41,3 +41,16 @@ https://github.com/codingZero/XRCarouselView
 ## C/C++ Chips
 * [C/C++中extern关键字详解](http://www.cnblogs.com/yc_sunniwell/archive/2010/07/14/1777431.html)
 * [计算机图形学](https://github.com/dayeren/Computer-Graphics/blob/master/README.md)
+
+***
+
+## Other Chips
+* [vim无插件配置](http://www.cnblogs.com/ma6174/archive/2011/12/10/2283393.html)
+* [iOS10的坑](http://www.jianshu.com/p/93546b63c523)
+* [Sublime Text3 插件](http://www.cnblogs.com/hykun/p/sublimeText3.html)
+* [重装mac系统](https://support.apple.com/zh-cn/HT204904)
+* [lighting room](http://bbs.feng.com/read-htm-tid-9044472.html)
+* [Mac预览插件](https://github.com/sindresorhus/quick-look-plugins)
+* [React Native](http://www.lcode.org/)
+* [intelij在线注册](http://idea.lanyus.com)
+* [tangram界面开发框架](http://tangram.pingguohe.net/)
