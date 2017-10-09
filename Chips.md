@@ -1,4 +1,4 @@
-# Chips
+## iOS Chips
 ###### iOS开发 数据持久化之对象归档
 http://www.jianshu.com/p/515673be8880
 ###### App上架教程
@@ -28,14 +28,16 @@ http://www.oschina.net/news/35019/apple-open-source
 
 ***
 
-# 第三方库
+## 第三方库
 ###### 图片轮播
 https://github.com/codingZero/XRCarouselView
 ###### 表单
-https://github.com/neoneye/SwiftyFORM
-
-https://github.com/xmartlabs/XLForm
-
-https://github.com/xmartlabs/Eureka
+* https://github.com/neoneye/SwiftyFORM
+* https://github.com/xmartlabs/XLForm
+* https://github.com/xmartlabs/Eureka
 
 ***
+
+## C/C++ Chips
+* [C/C++中extern关键字详解](http://www.cnblogs.com/yc_sunniwell/archive/2010/07/14/1777431.html)
+* [计算机图形学](https://github.com/dayeren/Computer-Graphics/blob/master/README.md)
