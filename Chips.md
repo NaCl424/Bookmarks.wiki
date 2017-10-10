@@ -4,7 +4,6 @@
 * [TextKit](http://www.jianshu.com/p/3f445d7f44d6)
 * [IDEA](http://www.waitsun.com/jetbrains-intellij-idea-15-0.html)
 * [九宫格密码](http://www.jianshu.com/p/5236e739247a)
-* [玉令天下博客](http://yulingtianxia.com/)
 * [LLVM](http://llvm.org/)
 * [掘金翻译](https://github.com/xitu/gold-miner)
 * [从零搭建和配置OSX开发环境](http://yuez.me/cong-ling-da-jian-he-pei-zhi-osxkai-fa-huan-jing/)
