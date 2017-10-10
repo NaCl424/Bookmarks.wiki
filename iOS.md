@@ -3,6 +3,7 @@
 * [iOS开发系列文章（持续更新……）](http://www.cnblogs.com/kenshincui/p/3985090.html)
 * [iOS|听云博客](http://blog.tingyun.com/web/article/list/label/82)
 * [Welcome | 刘彦玮的技术博客](http://liuyanwei.jumppo.com/index.html)
+* [玉令天下博客](http://yulingtianxia.com/)
 * [sunnyxx的技术博客](http://blog.sunnyxx.com/)
 * [Blog Archive - 雷纯锋的技术博客](http://blog.leichunfeng.com/blog/archives/)
 * [bang’s blog](http://blog.cnbang.net/)
