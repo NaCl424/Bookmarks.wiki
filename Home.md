@@ -7,14 +7,6 @@
 
 ***
 
-## 其他
-* [LearnOpenGL CN](https://learnopengl-cn.github.io/)
-* [泰然网 | 专业的游戏开发, 游戏制作, 游戏交流, 独立游戏, VR虚拟现实开发, VR虚拟现实学习社区](http://www.tairan.com/)
-* [设计达人 | 爱设计，爱分享。](http://www.shejidaren.com/)
-* [当然我在扯淡](http://www.yinwang.org/#)
-
-***
-
 ## 综合
 * [首页 - 简书](http://www.jianshu.com/)
 * [伯乐在线Github](https://github.com/jobbole)
@@ -24,10 +16,14 @@
 
 ***
 
-> [云栖社区-阿里云官方开发者社区_权威的云计算社区_大数据论坛_IT技术论坛](https://yq.aliyun.com/?spm=5176.100241.spm-yq-header.5.QRlEzg)
+## 其他
+* [设计达人 | 爱设计，爱分享。](http://www.shejidaren.com/)
+* [云栖社区-阿里云官方开发者社区_权威的云计算社区_大数据论坛_IT技术论坛](https://yq.aliyun.com/?spm=5176.100241.spm-yq-header.5.QRlEzg)
+* [LeanCloud](https://leancloud.cn/)
+* [码云 - 开源中国代码托管平台](http://git.oschina.net/)
+* [当然我在扯淡](http://www.yinwang.org/#)
 
-> [LeanCloud](https://leancloud.cn/)
+***
 
-> [码云 - 开源中国代码托管平台](http://git.oschina.net/)
-
-> [股海网-最好股票软件、股票公式、股票书籍免费下载中心](http://www.guhai.com.cn/)
+## Something
+* [股海网-最好股票软件、股票公式、股票书籍免费下载中心](http://www.guhai.com.cn/)
