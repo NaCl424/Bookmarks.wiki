@@ -1,6 +1,7 @@
 ## Web前端
 > JavaScript
 * [ECMAScript 6 入门 - ECMAScript 6入门](http://es6.ruanyifeng.com/)
+* [TypeScript](https://github.com/xcatliu/typescript-tutorial)
 
 > 资料
 * [前端导航网](http://jsdig.com/)
