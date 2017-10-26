@@ -9,7 +9,7 @@
 * [bang’s blog](http://blog.cnbang.net/)
 * [Casa Taloyum](https://casatwy.com/)
 * [开发技术前线](http://www.devtf.cn/)
-
+* [kittenyang](http://www.kittenyang.com/author/kittenyang/)
 > 其他
 * [objc中国](http://objccn.io/)
 * [Ray Wenderlich | Tutorials for iPhone / iOS Developers and Gamers](https://www.raywenderlich.com/)
