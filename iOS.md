@@ -11,7 +11,7 @@
 * [开发技术前线](http://www.devtf.cn/)
 * [kittenyang](http://www.kittenyang.com/author/kittenyang/)
 > 其他
-* [objc中国](http://objccn.io/)
+* [objc中国](https://www.objccn.io/issues/)
 * [Ray Wenderlich | Tutorials for iPhone / iOS Developers and Gamers](https://www.raywenderlich.com/)
 * [zhouhuanqiang/LearningIOS: Learning materials of iOS](https://github.com/zhouhuanqiang/LearningIOS)
 * [GitHub - Tim9Liu9/TimLiu-iOS: iOS开发常用三方库、插件、知名博客等等](https://github.com/Tim9Liu9/TimLiu-iOS)
