@@ -12,6 +12,7 @@
 * [七牛云直播技术博客](http://blog.qiniu.com/archives/6606)
 * [苹果开源代码](http://www.oschina.net/news/35019/apple-open-source)
 * [Dreamingwish](http://www.dreamingwish.com/)
+* [iOS核心动画](https://zsisme.gitbooks.io/ios-/content/index.html)
 ***
 
 ## 第三方库
