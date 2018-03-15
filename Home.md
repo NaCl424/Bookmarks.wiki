@@ -13,7 +13,7 @@
 * [推酷 - IT人专属的个性聚合阅读社区 - 推酷](http://www.tuicool.com/)
 * [SegmentFault](https://segmentfault.com/)
 * [开源中国 - 找到您想要的开源项目，分享和交流](http://www.oschina.net/)
-
+* [雷锋网](https://www.leiphone.com/)
 ***
 
 ## 其他
