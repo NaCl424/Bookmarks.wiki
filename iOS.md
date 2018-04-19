@@ -10,6 +10,7 @@
 * [Casa Taloyum](https://casatwy.com/)
 * [开发技术前线](http://www.devtf.cn/)
 * [kittenyang](http://www.kittenyang.com/author/kittenyang/)
+* [colin1994](http://colin1994.github.io/)
 > 其他
 * [objc中国](https://www.objccn.io/issues/)
 * [Ray Wenderlich | Tutorials for iPhone / iOS Developers and Gamers](https://www.raywenderlich.com/)
