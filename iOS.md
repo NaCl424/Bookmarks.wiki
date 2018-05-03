@@ -23,6 +23,7 @@
 
 > Swift
 * [The Swift Programming Language中文版](http://wiki.jikexueyuan.com/project/swift/)
+* [Swift51](http://www.swift51.com/)
 * [swift迷 - 专业的Apple swift开发中文社区](http://www.swiftmi.com/)
 * [SwiftV课堂 - 中国最大的Swift视频学习站](http://www.swiftv.cn/)
 * [swiftguide](http://www.swiftguide.cn)
